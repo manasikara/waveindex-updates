@@ -7,9 +7,9 @@
       "notes": "macOS 1.2.7 build 141: Live Preview Guides follow the sample BPM or waveform length, with divisions up to 1/64. Zoom reveals finer guides, and Guide Snap keeps selections and Loop Tool edges aligned to the chosen division. The header adds instant hints, Space resumes playback control after choosing a division, and the title bar shows the build number."
     },
     "win32": {
-      "version": "1.2.5",
-      "build": 397,
-      "notes": "Windows 1.2.5 build 397: Portable Library Index REVIEW waits for active saves, detects changed sidecars and offers retry for read errors. Sync verifies state safely under SQLite locks; sidebar and context menu clarify pending, verifying and failed states. A Welcome Certificate appears after first successful license activation and can be reopened from Help by licensed users. Instructions now cover these workflows."
+      "version": "1.2.6",
+      "build": 407,
+      "notes": "Windows 1.2.6 build 407: Live Preview adds Guides with BPM or waveform-length divisions from 1/1 to 1/64. Finer lines appear as you zoom in. Snap to audio cues or to Guides, with independent settings in each preview. Space controls playback immediately after choosing a division. The header controls show instant hints, and the title bar displays the app version and build number."
     }
   }
 }
