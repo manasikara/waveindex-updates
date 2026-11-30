@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "releases": {
     "darwin": {
-      "version": "1.2.6",
-      "build": 140,
-      "notes": "macOS 1.2.6 build 140: Portable Library Index REVIEW waits for active saves, verifies file identity before syncing, and offers clear choices for unavailable folders, conflicting copies and pending changes. Retry or cancel a drive read error without changing the sidecar. The Welcome Certificate can now be reopened from Help; after first successful Gumroad activation it appears automatically."
+      "version": "1.2.7",
+      "build": 141,
+      "notes": "macOS 1.2.7 build 141: Live Preview Guides follow the sample BPM or waveform length, with divisions up to 1/64. Zoom reveals finer guides, and Guide Snap keeps selections and Loop Tool edges aligned to the chosen division. The header adds instant hints, Space resumes playback control after choosing a division, and the title bar shows the build number."
     },
     "win32": {
       "version": "1.2.5",
