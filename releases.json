@@ -7,9 +7,9 @@
       "notes": "macOS 1.2.7 build 142: KEY transposes the active Live Preview and its Loop Tools at the current tempo. Update checks now refresh during a running session and when returning to the window after a check is overdue. Help > Check for Updates requests the latest result immediately."
     },
     "win32": {
-      "version": "1.2.6",
-      "build": 407,
-      "notes": "Windows 1.2.6 build 407: Live Preview adds Guides with BPM or waveform-length divisions from 1/1 to 1/64. Finer lines appear as you zoom in. Snap to audio cues or to Guides, with independent settings in each preview. Space controls playback immediately after choosing a division. The header controls show instant hints, and the title bar displays the app version and build number."
+      "version": "1.2.7",
+      "build": 410,
+      "notes": "Windows 1.2.7 build 410: Use KEY in Live Preview to change the key during playback while keeping the current tempo. Set the source note manually with FROM when it is unknown. Help > Check for Updates now checks immediately, and background checks can show a new-version notice while WAVEINDEX is running."
     }
   }
 }
