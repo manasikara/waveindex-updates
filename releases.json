@@ -3,8 +3,8 @@
   "releases": {
     "darwin": {
       "version": "1.2.7",
-      "build": 141,
-      "notes": "macOS 1.2.7 build 141: Live Preview Guides follow the sample BPM or waveform length, with divisions up to 1/64. Zoom reveals finer guides, and Guide Snap keeps selections and Loop Tool edges aligned to the chosen division. The header adds instant hints, Space resumes playback control after choosing a division, and the title bar shows the build number."
+      "build": 142,
+      "notes": "macOS 1.2.7 build 142: KEY transposes the active Live Preview and its Loop Tools at the current tempo. Update checks now refresh during a running session and when returning to the window after a check is overdue. Help > Check for Updates requests the latest result immediately."
     },
     "win32": {
       "version": "1.2.6",
