@@ -8,8 +8,8 @@
     },
     "win32": {
       "version": "1.2.7",
-      "build": 410,
-      "notes": "Windows 1.2.7 build 410: Use KEY in Live Preview to change the key during playback while keeping the current tempo. Set the source note manually with FROM when it is unknown. Help > Check for Updates now checks immediately, and background checks can show a new-version notice while WAVEINDEX is running."
+      "build": 415,
+      "notes": "Windows 1.2.7 build 415: Audio analysis uses two workers by default, with four available on supported PCs. The sample list stays usable during analysis, and the Analyzed filter updates as results arrive. Help now includes Technical Info, and Instructions have been refreshed."
     }
   }
 }
