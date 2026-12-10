@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "releases": {
     "darwin": {
-      "version": "1.2.7",
-      "build": 142,
-      "notes": "macOS 1.2.7 build 142: KEY transposes the active Live Preview and its Loop Tools at the current tempo. Update checks now refresh during a running session and when returning to the window after a check is overdue. Help > Check for Updates requests the latest result immediately."
+      "version": "1.2.8",
+      "build": 143,
+      "notes": "macOS 1.2.8 build 143: Audio analysis runs with two workers by default, with up to four on supported Macs. The Analyzed filter updates during analysis. Help now includes Technical Info."
     },
     "win32": {
       "version": "1.2.7",
