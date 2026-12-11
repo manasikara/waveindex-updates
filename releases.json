@@ -3,8 +3,8 @@
   "releases": {
     "darwin": {
       "version": "1.2.8",
-      "build": 143,
-      "notes": "macOS 1.2.8 build 143: Audio analysis runs with two workers by default, with up to four on supported Macs. The Analyzed filter updates during analysis. Help now includes Technical Info."
+      "build": 145,
+      "notes": "macOS 1.2.8 build 145: Waveindex and SFXIndex can use separate Portable Indexes in the same sample folder. Waveindex can reopen saved indexes with colons in folder or file names."
     },
     "win32": {
       "version": "1.2.8",
