@@ -7,9 +7,9 @@
       "notes": "macOS 1.2.8 build 143: Audio analysis runs with two workers by default, with up to four on supported Macs. The Analyzed filter updates during analysis. Help now includes Technical Info."
     },
     "win32": {
-      "version": "1.2.7",
-      "build": 415,
-      "notes": "Windows 1.2.7 build 415: Audio analysis uses two workers by default, with four available on supported PCs. The sample list stays usable during analysis, and the Analyzed filter updates as results arrive. Help now includes Technical Info, and Instructions have been refreshed."
+      "version": "1.2.8",
+      "build": 417,
+      "notes": "Windows 1.2.8 build 417: Re-add a removed library from its saved Portable Index. Windows identifies incompatible Mac paths. WAVEINDEX and SFXIndex can use separate Portable Indexes in the same sample folder."
     }
   }
 }
