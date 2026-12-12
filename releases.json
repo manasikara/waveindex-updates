@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "1.2.8",
-      "build": 145,
-      "notes": "macOS 1.2.8 build 145: Waveindex and SFXIndex can use separate Portable Indexes in the same sample folder. Waveindex can reopen saved indexes with colons in folder or file names."
+      "build": 146,
+      "notes": "macOS 1.2.8 build 146: Waveindex reads from a mounted NAS library at startup. Autoplay retries temporary network errors, and Portable Index saves retry when the index file is briefly locked."
     },
     "win32": {
       "version": "1.2.8",
-      "build": 417,
-      "notes": "Windows 1.2.8 build 417: Re-add a removed library from its saved Portable Index. Windows identifies incompatible Mac paths. WAVEINDEX and SFXIndex can use separate Portable Indexes in the same sample folder."
+      "build": 419,
+      "notes": "Windows 1.2.8 build 419: NAS startup and Autoplay recovery now cover UNC paths and mapped network drives. Portable Index saves recover from temporary locks and verify uncertain commits before clearing local changes."
     }
   }
 }
