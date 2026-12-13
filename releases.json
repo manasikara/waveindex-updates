@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "releases": {
     "darwin": {
-      "version": "1.2.8",
-      "build": 146,
-      "notes": "macOS 1.2.8 build 146: Waveindex reads from a mounted NAS library at startup. Autoplay retries temporary network errors, and Portable Index saves retry when the index file is briefly locked."
+      "version": "2.0.0",
+      "build": 149,
+      "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This macOS build also improves Live Preview layout in large libraries and makes the Spectrogram window easier to move."
     },
     "win32": {
-      "version": "1.2.8",
-      "build": 419,
-      "notes": "Windows 1.2.8 build 419: NAS startup and Autoplay recovery now cover UNC paths and mapped network drives. Portable Index saves recover from temporary locks and verify uncertain commits before clearing local changes."
+      "version": "2.0.0",
+      "build": 421,
+      "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This Windows build also updates the WAV transfer commands and the in-app Instructions."
     }
   }
 }
