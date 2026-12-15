@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "releases": {
     "darwin": {
-      "version": "2.0.0",
-      "build": 150,
-      "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This macOS build also improves Live Preview layout in large libraries and makes the Spectrogram window easier to move."
+      "version": "2.1.0",
+      "build": 152,
+      "notes": "WAVEINDEX 2.1 adds the PADSERVER sampler with 16 pads, keyboard and MIDI mapping, REC IN loops and overdubs, WAV recording with REC OUT, and 25 kit export targets. Save performances in .pskit files, dismiss missing folder reminders, and recover a missing portable index from the local catalog after confirmation."
     },
     "win32": {
-      "version": "2.0.0",
-      "build": 422,
-      "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This Windows build also updates the WAV transfer commands and the in-app Instructions."
+      "version": "2.1.0",
+      "build": 424,
+      "notes": "WAVEINDEX 2.1 adds the PADSERVER sampler with 16 pads, keyboard and MIDI mapping, REC IN loops and overdubs, WAV recording with REC OUT, and 25 kit export targets. Save performances in .pskit files, dismiss missing folder reminders, and recover a missing portable index from the local catalog after confirmation."
     }
   }
 }
