@@ -3,12 +3,12 @@
   "releases": {
     "darwin": {
       "version": "2.0.0",
-      "build": 149,
+      "build": 150,
       "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This macOS build also improves Live Preview layout in large libraries and makes the Spectrogram window easier to move."
     },
     "win32": {
       "version": "2.0.0",
-      "build": 421,
+      "build": 422,
       "notes": "WAVEINDEX 2.0 brings music and sound design tools into one workspace. Explore Named Regions, Taglist, Spectrogram, Live FFT, and expanded audio export. This Windows build also updates the WAV transfer commands and the in-app Instructions."
     }
   }
