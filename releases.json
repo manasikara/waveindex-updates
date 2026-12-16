@@ -8,8 +8,8 @@
     },
     "win32": {
       "version": "2.1.0",
-      "build": 470,
-      "notes": "WAVEINDEX 2.1 for Windows adds FX Rack with a VST3 instrument and four effects, Scraps and PADSERVER sample slicing. The first launch selects Xmas26, Jasmine, Dark, glass and animation. Later choices are remembered. Playing a synth with Caps Lock no longer opens Instructions when you press I."
+      "build": 473,
+      "notes": "VST3 instrument and effect windows now show the plug-in name and WAVEINDEX icon with a dark title bar on Windows 11. The What’s new panel opens once after each update."
     }
   }
 }
