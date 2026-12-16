@@ -8,8 +8,8 @@
     },
     "win32": {
       "version": "2.1.0",
-      "build": 424,
-      "notes": "WAVEINDEX 2.1 adds the PADSERVER sampler with 16 pads, keyboard and MIDI mapping, REC IN loops and overdubs, WAV recording with REC OUT, and 25 kit export targets. Save performances in .pskit files, dismiss missing folder reminders, and recover a missing portable index from the local catalog after confirmation."
+      "build": 470,
+      "notes": "WAVEINDEX 2.1 for Windows adds FX Rack with a VST3 instrument and four effects, Scraps and PADSERVER sample slicing. The first launch selects Xmas26, Jasmine, Dark, glass and animation. Later choices are remembered. Playing a synth with Caps Lock no longer opens Instructions when you press I."
     }
   }
 }
