@@ -8,8 +8,8 @@
     },
     "win32": {
       "version": "2.1.0",
-      "build": 474,
-      "notes": "VST3 instrument and effect windows now show the plug-in name and WAVEINDEX icon with a dark title bar on Windows 11. The What’s new panel opens once after each update. This build applies Xmas26, Jasmine, Dark, glass and animation on first launch, then remembers your choices."
+      "build": 473,
+      "notes": "VST3 instrument and effect windows now show the plug-in name and WAVEINDEX icon with a dark title bar on Windows 11. The What’s new panel opens once after each update."
     }
   }
 }
