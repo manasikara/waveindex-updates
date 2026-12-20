@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "2.1.0",
-      "build": 155,
-      "notes": "Fixes a JavaScript error when opening the Spectrogram window on macOS."
+      "build": 156,
+      "notes": "VST3 Early Access — Play WAVEINDEX as an instrument or use WAVEINDEX FX as an audio effect. Edit clips directly in supported DAWs with ARA 2. Automate 45 parameters, including pad levels and FX mix. Use MIDI FX to play instruments through chord generators and arpeggiators."
     },
     "win32": {
       "version": "2.1.0",
-      "build": 474,
-      "notes": "VST3 instrument and effect windows now show the plug-in name and WAVEINDEX icon with a dark title bar on Windows 11. The What’s new panel opens once after each update. This build applies Xmas26, Jasmine, Dark, glass and animation on first launch, then remembers your choices."
+      "build": 491,
+      "notes": "VST3 Early Access — Play WAVEINDEX as an instrument or use WAVEINDEX FX as an audio effect. Edit clips directly in supported DAWs with ARA 2. Automate 45 parameters, including pad levels and FX mix. Use MIDI FX to play instruments through chord generators and arpeggiators."
     }
   }
 }
