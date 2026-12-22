@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "2.2.0",
-      "build": 157,
-      "notes": "Multi-output routing for PADSERVER pads, Live Preview A/B, and hosted VST3 instruments. Search VST3 plug-ins by manufacturer before scanning. Improved foreground handling of hosted plug-in windows."
+      "build": 158,
+      "notes": "DAW Sync for both Live Previews with tempo and beat alignment, LINK transport control, automatic BPM detection, Pitch Lock and Tape. Record the WI mix, DAW input or both. Direct microphone capture in PADSERVER for VST3 Instrument and FX. Improved Space retriggering, shuffle, preview playback and editor resizing. Updated audio settings and Instructions."
     },
     "win32": {
       "version": "2.2.0",
-      "build": 498,
-      "notes": "Multi-output routing for PADSERVER pads, Live Preview A/B, and hosted VST3 instruments. Search VST3 plug-ins by manufacturer before scanning. Improved foreground handling of hosted plug-in windows."
+      "build": 522,
+      "notes": "DAW Sync for both Live Previews with tempo and beat alignment, LINK transport control, automatic BPM detection, Pitch Lock and Tape. Record the WI mix, DAW input or both. Direct microphone capture in PADSERVER for VST3 Instrument and FX. Improved Space retriggering, shuffle, preview playback and editor resizing. Updated audio settings and Instructions."
     }
   }
 }
