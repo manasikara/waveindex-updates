@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "2.2.0",
-      "build": 158,
-      "notes": "DAW Sync for both Live Previews with tempo and beat alignment, LINK transport control, automatic BPM detection, Pitch Lock and Tape. Record the WI mix, DAW input or both. Direct microphone capture in PADSERVER for VST3 Instrument and FX. Improved Space retriggering, shuffle, preview playback and editor resizing. Updated audio settings and Instructions."
+      "build": 161,
+      "notes": "Shift + R · Reverse — Reverse the selected audio in the active Live Preview. Shift + H · Half-Turn — Swap the two halves of the selection. Both halves still play forward."
     },
     "win32": {
       "version": "2.2.0",
-      "build": 522,
-      "notes": "DAW Sync for both Live Previews with tempo and beat alignment, LINK transport control, automatic BPM detection, Pitch Lock and Tape. Record the WI mix, DAW input or both. Direct microphone capture in PADSERVER for VST3 Instrument and FX. Improved Space retriggering, shuffle, preview playback and editor resizing. Updated audio settings and Instructions."
+      "build": 535,
+      "notes": "Shift + R · Reverse — Reverse the selected audio in the active Live Preview. Shift + H · Half-Turn — Swap the two halves of the selection. Both halves still play forward."
     }
   }
 }
