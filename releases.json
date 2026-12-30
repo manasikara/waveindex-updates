@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "2.2.0",
-      "build": 161,
-      "notes": "Shift + R · Reverse — Reverse the selected audio in the active Live Preview. Shift + H · Half-Turn — Swap the two halves of the selection. Both halves still play forward."
+      "build": 162,
+      "notes": "Apple Loops — Browse CAF loops by tempo, key and tags. Drag a WAV copy or the original CAF into your DAW."
     },
     "win32": {
       "version": "2.2.0",
-      "build": 535,
-      "notes": "Shift + R · Reverse — Reverse the selected audio in the active Live Preview. Shift + H · Half-Turn — Swap the two halves of the selection. Both halves still play forward."
+      "build": 538,
+      "notes": "Apple Loops — Browse CAF loops by tempo, key and tags. Drag a WAV copy or the original CAF into your DAW."
     }
   }
 }
