@@ -3,13 +3,13 @@
   "releases": {
     "darwin": {
       "version": "2.2.0",
-      "build": 163,
-      "notes": "Fixed an issue that could prevent you from removing a library."
+      "build": 165,
+      "notes": "Sound Design adds Retro Stretch / Pitch, Vinyl and Cassette presets with live A/B audition. Keep the processed sound when dragging samples to pads, SCRAPS or the desktop, or render a whole folder to WAV."
     },
     "win32": {
       "version": "2.2.0",
-      "build": 539,
-      "notes": "Fixed an issue that could prevent you from removing a library."
+      "build": 561,
+      "notes": "Sound Design adds Retro Stretch / Pitch, Vinyl and Cassette presets with live A/B audition. Keep the processed sound when dragging samples to pads, SCRAPS or the desktop, or render a whole folder to WAV."
     }
   }
 }
